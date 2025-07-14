@@ -7,6 +7,8 @@
     <li class="skill-wrapper"><i class="fa-solid fa-caret-right"></i>Interaction Design</li>
     <li class="skill-wrapper"><i class="fa-solid fa-caret-right"></i>Wireframing</li>
     <li class="skill-wrapper"><i class="fa-solid fa-caret-right"></i>Front-end Development</li>
+    <li class="skill-wrapper"><i class="fa-solid fa-caret-right"></i>Prototyping</li>
+    <li class="skill-wrapper"><i class="fa-solid fa-caret-right"></i>Visual Design</li>
   </ul>
 </template>
 

@@ -24,10 +24,12 @@
   time {
     text-decoration: underline;
     color: #393e46;
+    padding-left: 2px;
   }
 
   .cert-title {
     font-weight: bold;
+    margin-top: 2px;
   }
 
   .cert-info {

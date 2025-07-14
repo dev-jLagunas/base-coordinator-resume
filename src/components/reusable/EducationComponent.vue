@@ -13,6 +13,7 @@
   .date {
     text-decoration: underline;
     color: #393e46;
+    padding-left: 2px;
   }
 
   .edu-degree {

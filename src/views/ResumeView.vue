@@ -7,6 +7,7 @@ import AchievementsComponent from '@/components/reusable/AchievementsComponent.v
 import EducationComponent from '@/components/reusable/EducationComponent.vue'
 import LanguagesComponent from '@/components/reusable/LanguagesComponent.vue'
 import CertificationsComponent from '@/components/reusable/CertificationsComponent.vue'
+import PassionsComponent from '@/components/reusable/PassionsComponent.vue'
 </script>
 
 <template>
@@ -186,6 +187,8 @@ import CertificationsComponent from '@/components/reusable/CertificationsCompone
       <EducationComponent />
       <h3 class="section-title">LANGUAGES</h3>
       <LanguagesComponent />
+      <h3 class="section-title">PASSIONS</h3>
+      <PassionsComponent />
     </section>
   </main>
 </template>
@@ -198,12 +201,12 @@ import CertificationsComponent from '@/components/reusable/CertificationsCompone
   position: relative;
 }
 
-/* .ux-section {
+.ux-section {
   background-color: rgb(243, 239, 239);
   padding: 1rem;
   margin-top: 0.5rem;
   margin-right: 0.5rem;
-} */
+}
 
 .basic-title {
   margin-top: 1rem;

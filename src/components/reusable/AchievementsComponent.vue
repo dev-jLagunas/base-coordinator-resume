@@ -39,6 +39,7 @@
 
     .achieve-title {
       font-weight: bold;
+      margin-top: 2px;
     }
 
     .achieve-desc {
