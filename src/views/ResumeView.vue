@@ -17,8 +17,40 @@ import PassionsComponent from '@/components/reusable/PassionsComponent.vue'
       <div class="ux-section">
         <h3 class="section-title ux-title">UX EXPERIENCE</h3>
         <WorkExperience
+          id="ux-capstone"
+          url="https://dev-jlagunas.github.io/bean-and-beast/#/"
+          jobTitle="UX Designer (Capstone Project)"
+          employerName="Bean & Beast"
+          jobDate="07/2025"
+          employerLocation="Personal Project"
+          :jobDescriptions="[
+            {
+              bold: 'Followed the complete UX design thinking process: ',
+              detail:
+                'Conducted user interviews, synthesized insights, created empathy maps, personas, journey maps, Crazy 8s, wireframes, and hi-fi prototypes to build a fully realized brand and product experience from scratch.',
+            },
+            {
+              bold: 'Designed a fictional chocolate brand with cohesive storytelling: ',
+              detail:
+                'Crafted six character-driven animal personas and matched them with striking abstract visuals and emotionally resonant packaging to create a memorable premium chocolate gifting experience.',
+            },
+            {
+              bold: 'Coded a fully responsive e-commerce site using Vue and Tailwind CSS: ',
+              detail:
+                'Engineered a reusable component structure, global Pinia store, and dynamic cart modal to streamline development and ensure scalability across products, merchandise, and user flows.',
+            },
+            {
+              bold: 'Applied UX best practices to every design and code decision: ',
+              detail:
+                'Used Figma for prototyping, prioritized clarity and consistency, and built reusability into both UI patterns and code logic to simulate a real professional workflow.',
+            },
+          ]"
+        />
+
+        <WorkExperience
           id="ux-cafe"
           jobTitle="UX Designer"
+          url="https://cafe-triangle.com/"
           employerName="Cafe Triangle"
           jobDate="07/2022 to 05/2023"
           employerLocation="Ishikawa, Japan"
@@ -66,6 +98,29 @@ import PassionsComponent from '@/components/reusable/PassionsComponent.vue'
       </div>
       <h3 class="section-title">WORK EXPERIENCE</h3>
       <WorkExperience
+        jobTitle="Career Events and Marketing Coordinator"
+        jobDate="02/2025 to 07/2025"
+        employerName="University of San Diego"
+        employerLocation="San Diego, CA"
+        :jobDescriptions="[
+          {
+            bold: 'Coordinated logistics for major events: ',
+            detail:
+              'Managed in-person and virtual career fairs, networking events, and panels, including vendors, registration, space, and on-site setup.',
+          },
+          {
+            bold: 'Led year-round marketing operations: ',
+            detail:
+              'Planned campaigns, ran social media, and maintained brand consistency across flyers, newsletters, and digital content.',
+          },
+          {
+            bold: 'Guided student marketing team: ',
+            detail:
+              'Worked with 3 interns to create content, edit videos, and support high-volume events and workflows.',
+          },
+        ]"
+      />
+      <WorkExperience
         id="work-cafe"
         jobTitle="Owner/Manager"
         jobDate="06/2021 to 04/2024"
@@ -89,29 +144,7 @@ import PassionsComponent from '@/components/reusable/PassionsComponent.vue'
           },
         ]"
       />
-      <WorkExperience
-        jobTitle="Career Events and Marketing Coordinator"
-        jobDate="02/2025 to 07/2025"
-        employerName="University of San Diego"
-        employerLocation="San Diego, CA"
-        :jobDescriptions="[
-          {
-            bold: 'Coordinated logistics for major events: ',
-            detail:
-              'Managed in-person and virtual career fairs, networking events, and panels, including vendors, registration, space, and on-site setup.',
-          },
-          {
-            bold: 'Led year-round marketing operations: ',
-            detail:
-              'Planned campaigns, ran social media, and maintained brand consistency across flyers, newsletters, and digital content.',
-          },
-          {
-            bold: 'Guided student marketing team: ',
-            detail:
-              'Worked with 3 interns to create content, edit videos, and support high-volume events and workflows.',
-          },
-        ]"
-      />
+
       <WorkExperience
         jobTitle="Assistant Language Teacher"
         jobDate="09/2019 to 03/2021"

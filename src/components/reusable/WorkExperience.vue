@@ -1,5 +1,6 @@
 <script setup>
 defineProps({
+  url: String,
   jobTitle: String,
   jobDate: String,
   employerName: String,
@@ -14,7 +15,14 @@ defineProps({
 <template>
   <article class="work-experience-container">
     <div class="title-date-container">
-      <p class="employer-name">{{ employerName }}</p>
+      <p class="employer-name">
+        <a v-if="url" :href="url" target="_blank" rel="noopener noreferrer">
+          {{ employerName }}
+        </a>
+        <span v-else>
+          {{ employerName }}
+        </span>
+      </p>
       <span class="job-date">{{ jobDate }}</span>
     </div>
 

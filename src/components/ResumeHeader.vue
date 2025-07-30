@@ -8,11 +8,11 @@
     </div>
     <h1 class="header-title">Juan Lagunas</h1>
     <p class="header-intro-paragraph">
-      A career-changer with a background in business ownership, systems, design, and customer
-      experience. Brings strong UX skills grounded in real-world application. From developing a
-      multilingual website and refactoring marketing systems to creating scalable design systems for
-      higher education. Known for discipline, clarity, and a commitment to continuous personal
-      growth and improvement.
+      Career-changer with a background in business ownership, systems, and customer experience, now
+      focused on UX design that’s practical, scalable, and human-centered. Brings 3+ years of
+      applied UX experience, including multilingual responsive sites, workflow systems, and
+      brand-aligned design assets. Known for disciplined execution, cross-functional collaboration,
+      and a deep commitment to clarity and continuous growth.
     </p>
   </header>
 </template>
